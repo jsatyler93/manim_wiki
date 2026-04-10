@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "1ded8947ed561442",
+    "type": "split",
+    "children": [
+      {
+        "id": "8602eb6e4575dcf0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8f73be2483fcaae5",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vue graphique"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1f1366087ecaa4f1",
+    "type": "split",
+    "children": [
+      {
+        "id": "a96e1a5fc8a847b2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5d3fac84f213f0c1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "b62e45fe98ec3718",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "9ed70d4c70da0803",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Signets"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 259.5
+  },
+  "right": {
+    "id": "7ddca312b54c9819",
+    "type": "split",
+    "children": [
+      {
+        "id": "9870e42692496915",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "01998623b399af43",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "wiki/animations/numbers.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rétrolien pour numbers"
+            }
+          },
+          {
+            "id": "1f0885df3f8bc439",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "wiki/animations/numbers.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liens sortants de numbers"
+            }
+          },
+          {
+            "id": "403d3e92c18e3e52",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Mots-clés"
+            }
+          },
+          {
+            "id": "67727e02c9544090",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Toutes les propriétés"
+            }
+          },
+          {
+            "id": "6ddc98207c40268a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "wiki/animations/numbers.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Plan de numbers"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer une nouvelle toile": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false
+    }
+  },
+  "active": "8f73be2483fcaae5",
+  "lastOpenFiles": [
+    "wiki/animations/numbers.md",
+    "patterns/updater_patterns.md",
+    "wiki/animations/updaters.md",
+    "wiki/animations/rotation.md",
+    "wiki/animations/transform.md",
+    "wiki/animations/growing.md",
+    "wiki/animations/indication.md",
+    "wiki/animations/fading.md",
+    "wiki/utils/space_ops.md",
+    "wiki/utils/tex_templates.md",
+    "wiki/utils/rate_functions.md",
+    "wiki/templates/source_note_template.md",
+    "wiki/templates/reference_page_template.md",
+    "wiki/templates/catalog_page_template.md",
+    "wiki/mobjects/frame.md",
+    "wiki/mobjects/table.md",
+    "wiki/mobjects/vector_field.md",
+    "wiki/scenes/linear_transformation_scene.md",
+    "wiki/scenes/vector_scene.md",
+    "wiki/utils/_overview.md",
+    "wiki/workflows/parallel_work_plan.md",
+    "wiki/camera/multi_camera.md",
+    "wiki/camera/mapping_camera.md",
+    "wiki/scenes/moving_camera_scene.md",
+    "wiki/camera/three_d_camera.md",
+    "wiki/camera/moving_camera.md",
+    "wiki/projects",
+    "wiki/templates",
+    "wiki/workflows",
+    "wiki/sources",
+    "wiki/camera",
+    "wiki/tools/build_3b1b_concept_inventory.py",
+    "wiki/tools",
+    "wiki/INGEST_PIPELINE.md.tmp.24092.1775771343799",
+    "wiki/catalog",
+    "wiki/patterns"
+  ]
+}
